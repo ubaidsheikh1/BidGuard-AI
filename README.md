@@ -423,3 +423,17 @@ Distributed under the **MIT License**. See `LICENSE` for details.
 
 ---
 *Developed for Smart India Hackathon (SIH26100) — Advancing Integrity, Automation & Transparency in Public Procurement.*
+## My Contributions – Ubaidullah Sheikh
+
+As a member of the BidGuard-AI development team,
+I contributed to:
+
+- OCR and Document Processing
+- Automated Compliance Verification
+- Cross-Document Consistency Checking
+- Streamlit Dashboard Development
+- Audit Logging System
+
+**GitHub:** [ubaidsheikh1](https://github.com/ubaidsheikh1)
+
+
