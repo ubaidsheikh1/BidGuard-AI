@@ -436,4 +436,10 @@ I contributed to:
 
 **GitHub:** [ubaidsheikh1](https://github.com/ubaidsheikh1)
 
+### Original Development History
+
+[View my original project commits](https://github.com/BidGuard-Org/BidGuard-AI/commits/feature/vision-ocr-dashboard/?author=ubaidsheikh1)
+
+
+
 
